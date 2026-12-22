@@ -5,7 +5,7 @@ import { createTranzakPayment, cors, json } from "../_shared/tranzak.ts";
 
 const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const SEND_RETURN_URL = Deno.env.get("TRANZAK_SEND_RETURN_URL") === "true";
-const SITE_URL = Deno.env.get("SITE_URL") || "https://zayden509.github.io/lekol-anliy/";
+const SITE_URL = Deno.env.get("SITE_URL") || "https://lorensschool.academy/";
 
 function newId() {
   const a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", b = crypto.getRandomValues(new Uint8Array(8));

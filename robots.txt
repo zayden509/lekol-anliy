@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://zayden509.github.io/lekol-anliy/sitemap.xml
+Sitemap: https://lorensschool.academy/sitemap.xml

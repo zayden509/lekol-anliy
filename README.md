@@ -32,7 +32,7 @@ Louvri `index.html` nan navigatè a. Oswa aktive **GitHub Pages** (Settings → 
 1. Ale sou https://console.cloud.google.com → kreye yon pwojè (egzanp: "Lorens School").
 2. **APIs & Services → OAuth consent screen**: chwazi "External", mete non sit la, imèl ou, epi pibliye l.
 3. **APIs & Services → Credentials → Create credentials → OAuth client ID** → tip **Web application**.
-4. Nan **Authorized JavaScript origins**, mete: `https://zayden509.github.io` (epi domèn ou si w genyen youn, egzanp `https://lorensschool.com`).
+4. Nan **Authorized JavaScript origins**, mete: `https://lorensschool.academy` ak `https://www.lorensschool.academy`.
 5. Kopye **Client ID** a (li fini ak `.apps.googleusercontent.com`).
 6. Nan `index.html`, chèche `const GOOGLE_CLIENT_ID="";` epi kole ID a ant gimè yo.
 
