@@ -37,3 +37,6 @@ Louvri `index.html` nan navigatè a. Oswa aktive **GitHub Pages** (Settings → 
 6. Nan `index.html`, chèche `const GOOGLE_CLIENT_ID="";` epi kole ID a ant gimè yo.
 
 ⚠️ Sou yon vrè sit, backend la dwe verifye token Google la anvan li louvri kont lan.
+
+## Peman tout bon (Tranzak)
+Gade [supabase/README-PEMAN.md](supabase/README-PEMAN.md) pou etap yo an kreyòl.

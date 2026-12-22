@@ -1,0 +1,6 @@
+# Konfigirasyon fonksyon Lekòl Anliy
+[functions.lekol-pay-create]
+verify_jwt = false
+
+[functions.lekol-pay-status]
+verify_jwt = false
