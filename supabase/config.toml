@@ -1,4 +1,4 @@
-# Konfigirasyon fonksyon Lekòl Anliy
+# Konfigirasyon fonksyon Lorens School
 [functions.lekol-pay-create]
 verify_jwt = false
 

@@ -1,4 +1,4 @@
-# Mete sèvè peman Lekòl Anliy la an liy sou Supabase, otomatikman.
+# Mete sèvè peman Lorens School la an liy sou Supabase, otomatikman.
 # Li mache sèlman si sekrè sa yo nan GitHub (Settings → Secrets and variables → Actions):
 #   SUPABASE_ACCESS_TOKEN, SUPABASE_PROJECT_REF, TRANZAK_API_KEY
 name: Mete sèvè Supabase an liy

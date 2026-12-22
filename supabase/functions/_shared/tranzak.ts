@@ -1,4 +1,4 @@
-// Kliyan Tranzak pou Lekòl Anliy (menm API ak Topsy Top Up).
+// Kliyan Tranzak pou Lorens School (menm API ak Topsy Top Up).
 // Kle a soti nan sekrè Supabase TRANZAK_API_KEY, li pa janm nan sit la.
 const BASE = "https://api.tranzak.co/api/gateway/v1";
 const API_KEY = Deno.env.get("TRANZAK_API_KEY") || "";
@@ -35,4 +35,4 @@ export const KO = ["failed", "failure", "cancelled", "canceled", "expired", "dec
 
 export const cors = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
 export const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
-export const REF_RE = /^LA-[A-Z0-9]{8}$/;
+export const REF_RE = /^LS-[A-Z0-9]{8}$/;

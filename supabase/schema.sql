@@ -1,4 +1,4 @@
--- Lekòl Anliy — baz done pou peman Tranzak (MonCash / NatCash)
+-- Lorens School — baz done pou peman Tranzak (MonCash / NatCash)
 -- Kole tout fichye sa a nan Supabase → SQL Editor → Run. Ou ka relanse l san danje.
 
 create table if not exists public.courses (
@@ -17,7 +17,7 @@ create table if not exists public.promos (
 );
 
 create table if not exists public.orders (
-  id text primary key,                              -- LA-XXXXXXXX
+  id text primary key,                              -- LS-XXXXXXXX
   parent_id text references public.orders(id),      -- pou "peye rès la"
   course_id text not null references public.courses(id),
   plan text not null check (plan in ('full','two','dep','rest')),

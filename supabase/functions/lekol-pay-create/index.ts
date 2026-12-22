@@ -1,4 +1,4 @@
-// Kòmanse yon peman Lekòl Anliy via Tranzak (MonCash oswa NatCash).
+// Kòmanse yon peman Lorens School via Tranzak (MonCash oswa NatCash).
 // Pri a toujou soti nan tab "courses" la, pa nan sit la.
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { createTranzakPayment, cors, json } from "../_shared/tranzak.ts";
@@ -9,7 +9,7 @@ const SITE_URL = Deno.env.get("SITE_URL") || "https://zayden509.github.io/lekol-
 
 function newId() {
   const a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", b = crypto.getRandomValues(new Uint8Array(8));
-  return "LA-" + Array.from(b, (x) => a[x % a.length]).join("");
+  return "LS-" + Array.from(b, (x) => a[x % a.length]).join("");
 }
 const clean = (v: unknown, n: number) => String(v ?? "").trim().slice(0, n);
 
@@ -57,8 +57,8 @@ Deno.serve(async (req) => {
     const body: Record<string, unknown> = {
       amount, currency: "HTG", payment_method: method,
       customer_name: name, customer_email: email, customer_phone: whatsapp,
-      description: `Lekòl Anliy ${id} — ${course_id}`.slice(0, 140),
-      reference: id, metadata: { order_id: id, site: "lekol-anliy" },
+      description: `Lorens School ${id} — ${course_id}`.slice(0, 140),
+      reference: id, metadata: { order_id: id, site: "lorens-school" },
     };
     if (SEND_RETURN_URL) body.return_url = `${SITE_URL}?lekol_order=${id}`;
     let p;

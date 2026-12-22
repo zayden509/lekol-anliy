@@ -1,7 +1,7 @@
 # Peman tout bon ak Tranzak (MonCash / NatCash)
 
-Lekòl Anliy sèvi ak **menm kont Tranzak** ak Topsy Top Up, men ak **pwòp sèvè Supabase pa l**.
-Kòmand Lekòl Anliy yo kòmanse ak **LA-**. Konsa, yo pa janm mele ak kòmand Topsy yo (TS-).
+Lorens School sèvi ak **menm kont Tranzak** ak Topsy Top Up, men ak **pwòp sèvè Supabase pa l**.
+Kòmand Lorens School yo kòmanse ak **LS-**. Konsa, yo pa janm mele ak kòmand Topsy yo (TS-).
 
 ## Kijan li mache
 1. Etidyan an chwazi fòmasyon an, epi li peze **Peye**.
