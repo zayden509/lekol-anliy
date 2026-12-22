@@ -920,6 +920,34 @@ td.r,th.r{text-align:right}
 .lockc h2{font-size:26px}
 .lockc .fld{text-align:left}
 
+/* 2 fòmasyon pa ranje sou telefòn */
+@media (max-width:700px){
+  .plist{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pcard{border-radius:20px;padding:6px}
+  .pcard .cov{border-radius:15px}
+  .pbody{padding:10px 6px 6px;gap:6px}
+  .pbody h3{font-size:14.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding-bottom:0!important;border-bottom:0!important}
+  .pdesc,.plabel{display:none}
+  .prow{gap:4px}
+  .pprice{font-size:18px!important;margin-top:0!important}
+  .inst{font-size:11px;padding:3px 8px}
+  .sub{font-size:12px;margin-top:0}
+  .meta{font-size:11px;gap:4px}.meta .ct{font-size:10px;letter-spacing:.06em}.lvl{gap:4px}.lvl .bars{display:none}
+  .pbtns{grid-template-columns:1fr!important;gap:6px;margin-top:4px!important}
+  .bout{padding:8px;font-size:13px;border-width:1.5px}
+  .benr{padding:4px 4px 4px 12px;font-size:13px}.benr .arr{width:30px;height:30px}.benr .arr svg.i{width:16px;height:16px}
+  .benr.full{padding:9px 8px}
+}
+@container (max-width:300px){
+  .cov .brand,.cov .tp.w{display:none}
+  .cov .tp{font-size:9px;padding:3px 7px;gap:3px}.cov .tp svg.i{width:10px;height:10px}
+  .cov .tp.st{font-size:9px}.cov .tp.st::before{width:6px;height:6px}
+  .cov .ttl span{font-size:10px}
+  .cov .eye{font-size:7px;letter-spacing:.15em}
+  .cov .date{font-size:10px;padding:3px 8px}.cov .date::before{width:6px;height:6px}
+}
+@media (min-width:701px){.plist{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}}
+
 /* chat, toast, tabs */
 .chatbtn{position:fixed;right:max(18px,calc(env(safe-area-inset-right,0px) + 18px));bottom:calc(92px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:var(--hero);color:var(--hero-ink);border:0;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:15;box-shadow:0 10px 26px rgba(5,7,13,.3)}
 .chatbtn svg.i{width:28px;height:28px}
