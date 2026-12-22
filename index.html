@@ -912,6 +912,14 @@ td.r,th.r{text-align:right}
 .spin{width:54px;height:54px;border-radius:50%;border:5px solid var(--soft);border-top-color:var(--gold);animation:spin 1s linear infinite}
 @media (prefers-reduced-motion:reduce){.spin{animation-duration:3s}}
 
+/* espas prive */
+#v-lock{align-items:center;padding-block:40px 80px}
+.lockc{width:min(440px,100%);background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:28px 22px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;box-shadow:0 14px 40px rgba(10,15,28,.08)}
+.lockc .lic{width:60px;height:60px;border-radius:18px;background:var(--hero);color:var(--gold);display:flex;align-items:center;justify-content:center}
+.lockc .lic svg.i{width:28px;height:28px}
+.lockc h2{font-size:26px}
+.lockc .fld{text-align:left}
+
 /* chat, toast, tabs */
 .chatbtn{position:fixed;right:max(18px,calc(env(safe-area-inset-right,0px) + 18px));bottom:calc(92px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:var(--hero);color:var(--hero-ink);border:0;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:15;box-shadow:0 10px 26px rgba(5,7,13,.3)}
 .chatbtn svg.i{width:28px;height:28px}
@@ -992,8 +1000,7 @@ nav.tabs a.on{background:var(--gold-soft);color:var(--gold)}
     <nav class="desk">
       <a href="#akey" data-v="akey">Akèy</a>
       <a href="#kou" data-v="kou">Fòmasyon</a>
-      <a href="#pwofese" data-v="pwofese">Pwofesè</a>
-      <a href="#admin" data-v="admin">Admin</a>
+      <a href="#klas" data-v="klas">Klas mwen</a>
     </nav>
     <div class="hright">
       <a class="iconbtn" id="userBtn" href="#kont" aria-label="Konekte"><svg class="i"><use href="#i-user"/></svg></a>
@@ -1012,8 +1019,6 @@ nav.tabs a.on{background:var(--gold-soft);color:var(--gold)}
       <a href="#kou" data-v="kou" data-tab="all">Fòmasyon</a>
       <a href="#kou" data-tab="soon"><span class="rdot"></span>Rezève yon plas<span class="bdg">25 NOV</span></a>
       <a href="#klas" data-v="klas">Klas & mesaj</a>
-      <a href="#pwofese" data-v="pwofese">Espas pwofesè</a>
-      <a href="#admin" data-v="admin">Panèl admin</a>
       <a href="#akey" data-goto="help">Kontak</a>
       <div class="join"><h3><svg class="i"><use href="#i-rocket"/></svg>Vin jwenn Lorens School</h3><p class="muted">Devlope konpetans ou nan nouvo ekonomi dijital la.</p><a class="btn dark" href="#kou" data-tab="all">Dekouvri fòmasyon yo</a></div>
     </div>
@@ -1087,6 +1092,8 @@ nav.tabs a.on{background:var(--gold-soft);color:var(--gold)}
 
 <section class="view" id="v-klas" hidden></section>
 
+<section class="view" id="v-lock" hidden></section>
+
 <section class="view" id="v-pwofese" hidden>
   <div class="tswitch" id="tSwitch"></div>
   <div class="ahero" id="tHero"></div>
@@ -1129,7 +1136,7 @@ nav.tabs a.on{background:var(--gold-soft);color:var(--gold)}
         </div>
       </div>
       <details class="fcol" open><summary>Lorens School<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="#akey">Konsènan nou</a></li><li><a href="#kou">Fòmasyon</a></li><li><a href="#kou" data-tab="soon">Rezève yon plas</a></li><li><a href="#klas">Klas & mesaj</a></li></ul></details>
-      <details class="fcol" open><summary>Pou pwofesè<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="#enskri" data-teachcta="1">Vin anseye</a></li><li><a href="#pwofese">Espas pwofesè</a></li><li><a href="#akey" data-goto="tpromo">Kalkile revni w</a></li><li><a href="#admin">Admin</a></li></ul></details>
+      <details class="fcol" open><summary>Pou pwofesè<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="#enskri" data-teachcta="1">Vin anseye</a></li><li><a href="#akey" data-goto="tpromo">Kalkile revni w</a></li></ul></details>
       <details class="fcol" open><summary>Èd<svg class="i"><use href="#i-down"/></svg></summary><ul><li><a href="#akey" data-goto="help">Kontakte nou</a></li><li><a href="#akey" data-faq="1">Kesyon moun poze</a></li><li><a href="#akey">Konfidansyalite</a></li><li><a href="#akey">Kondisyon itilizasyon</a></li></ul></details>
       <div class="fcon">
         <h4>Kontak</h4>
@@ -1160,8 +1167,8 @@ nav.tabs a.on{background:var(--gold-soft);color:var(--gold)}
   <a href="#akey" data-v="akey"><svg class="i"><use href="#i-home"/></svg><span>Akèy</span></a>
   <a href="#kou" data-v="kou" data-focus="1"><svg class="i"><use href="#i-search"/></svg><span>Chèche</span></a>
   <a href="#kou" data-v="kou"><svg class="i"><use href="#i-bag"/></svg><span>Fòmasyon</span></a>
-  <a href="#pwofese" data-v="pwofese"><svg class="i"><use href="#i-user"/></svg><span>Pwofesè</span></a>
-  <a href="#admin" data-v="admin"><svg class="i"><use href="#i-board"/></svg><span>Admin</span></a>
+  <a href="#klas" data-v="klas"><svg class="i"><use href="#i-chat"/></svg><span>Klas</span></a>
+  <a href="#kont" data-v="kont"><svg class="i"><use href="#i-user"/></svg><span>Kont</span></a>
 </nav>
 <div class="toast" id="toast" hidden></div>
 
@@ -1541,7 +1548,7 @@ function renderCheckout(){
     <div class="ck-card slim"><span class="rtitle">Sa k ap pase kounye a</span><ol class="next"><li>N ap voye konfimasyon an sou WhatsApp <b>${esc(L.wa)}</b>.</li><li>Kont etidyan w ap kreye ak <b>${esc(L.email)}</b>.</li><li>Klas yo kòmanse <b>${promoLabel}</b>.</li></ol></div>
     ${me()?`<a class="paybtn" href="#kont" style="text-decoration:none">Ale nan espas etidyan mwen <svg class="i"><use href="#i-arrow"/></svg></a>`:`<div class="dhint"><div><b>Kreye kont ou</b><small>Pou swiv fòmasyon w ak peman w yo</small></div><button class="btn gold sm" data-goenskri="1">Kreye kont</button></div>`}
     ${isLive()?`<p class="note">Kenbe nimewo kòmand ou <b>${L.ref}</b>. Si w gen yon kesyon, ekri nou sou WhatsApp ak nimewo sa a.</p>`:`<p class="note">Sa se yon demo: pa gen vrè lajan ki soti. ${fmt(split(L.p.today).tp)} HTG ale nan balans ${t.name} nan espas pwofesè a.</p>`}
-    <div class="pbtns" style="grid-template-columns:1fr 1fr"><a class="bout" href="#akey" style="text-align:center;text-decoration:none">Retounen lakay</a><a class="benr full" href="#pwofese" style="text-decoration:none">Wè espas pwofesè</a></div>`;
+    <div class="pbtns" style="grid-template-columns:1fr 1fr"><a class="bout" href="#akey" style="text-align:center;text-decoration:none">Retounen lakay</a><a class="benr full" href="${me()?"#kont":"#enskri"}" style="text-decoration:none">${me()?"Espas etidyan mwen":"Kreye kont mwen"}</a></div>`;
   }
 }
 document.addEventListener("input",e=>{const id=e.target.id;
@@ -1942,6 +1949,23 @@ document.addEventListener("submit",e=>{if(e.target.id!="gDemoForm")return;e.prev
   googleLogin({name:n,email:m,pic:""})});
 loadGIS();
 
+/* ---------- espas prive (admin + pwofesè) ----------
+   Kòd la pa janm ekri isit la, se sèlman "hash" li. Sa kache paj yo pou vizitè yo,
+   men se login Supabase ki pral bay vrè sekirite lè backend la pare. */
+const PRIV_HASH="7ebec25d14eb45d62894d47ed9b6eec7622915b5f0858efa733d6d1d7d751fde";
+const PRIV=["admin","pwofese"];
+function privOk(){try{return sessionStorage.getItem("ls-priv")==PRIV_HASH}catch(_){return false}}
+async function sha256(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+let lockWant="admin",lockTries=0;
+function renderLock(){$("v-lock").innerHTML=`<form class="lockc" id="lockForm" novalidate><span class="lic"><svg class="i"><use href="#i-lock"/></svg></span><h2>Espas prive</h2><p class="muted">Paj sa a se pou ekip Lorens School sèlman. Antre kòd aksè a.</p>
+  <label class="fld" for="lkCode" style="width:100%"><span><svg class="i"><use href="#i-lock"/></svg>Kòd aksè</span><input id="lkCode" type="password" autocomplete="off" autocapitalize="characters" placeholder="LORENS-XXXXXX"></label>
+  <p class="ckerr" id="lkErr" hidden></p><button class="paybtn" type="submit">Antre <svg class="i"><use href="#i-arrow"/></svg></button><a class="linkbtn" href="#akey">← Retounen lakay</a></form>`;setTimeout(()=>{const i=$("lkCode");i&&i.focus()},50)}
+document.addEventListener("submit",async e=>{if(e.target.id!="lockForm")return;e.preventDefault();const v=$("lkCode").value.trim().toUpperCase(),er=$("lkErr");
+  if(lockTries>=5){er.hidden=false;er.textContent="Twòp esè. Rafrechi paj la epi eseye ankò.";return}
+  let h="";try{h=await sha256(v)}catch(_){er.hidden=false;er.textContent="Navigatè sa a pa ka tcheke kòd la. Eseye sou lorensschool.academy.";return}
+  if(h===PRIV_HASH){try{sessionStorage.setItem("ls-priv",h)}catch(_){}location.hash="#"+lockWant;route()}
+  else{lockTries++;er.hidden=false;er.textContent="Kòd la pa bon.";$("lkCode").select()}});
+
 /* ---------- admin ---------- */
 let aTab="apesi",aQ="",aF="all",aRange=14;
 const ost=o=>o.paid>=o.total?"full":o.plan=="dep"?"dep":"part";
@@ -2072,7 +2096,9 @@ applyExtras();
 function render(){renderCourses();renderTeacher();renderAdmin();updUser();updBadges();tcRender()}
 function route(){
   const v0=(location.hash||"#akey").slice(1);if((v0=="kont"||v0=="klas")&&!me()){auTab="login";location.replace("#enskri");return}
-  const v=v0,ok=["akey","kou","peye","enskri","kont","klas","pwofese","admin"].includes(v)?v:"akey";
+  let v=v0;if(PRIV.includes(v)&&!privOk()){lockWant=v;v="lock"}
+  const ok=["akey","kou","peye","enskri","kont","klas","pwofese","admin","lock"].includes(v)?v:"akey";
+  if(ok=="lock")renderLock();
   if(ok=="klas")renderKlas();
   if(ok=="enskri")renderAuth();if(ok=="kont")renderKont();
   if(ok=="peye"){if(CK.step==3&&!CK.last)CK.step=1;if(CK.step==2&&ckProblems().length)CK.step=1;renderCheckout()}
